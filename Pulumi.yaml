@@ -1,0 +1,4 @@
+name: aws-infra
+runtime: nodejs
+description: Dynamic AWS infra via YAML
+
